@@ -100,6 +100,8 @@ Based on research, construct a marketing strategy. Think in layers:
 - Partnerships — complementary apps, communities, creators
 - PR and earned media — what's the story, who would cover it
 
+Read `references/organic-growth-system.md` when the user has little or no ad budget and organic short-form content is the main lever — it's a step-by-step playbook for building a zero-budget UGC content engine that scales an app toward ~$10k/month (research winners, post at volume, track engagement over views, double down on winners, automate reposts).
+
 **Layer 3: Paid Acquisition (only after organic signals exist)**
 - Which platforms to test first and why
 - Budget allocation — start small, test, scale what works
